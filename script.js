@@ -25,8 +25,7 @@ const ITEMS = [
     title: "Algol",
     blurb: "Algol started with two songs from Andrea Mazzariello\u2019s album, <em>War Footing</em>, that Reeves rewired and slowed down before passing them back to Mazzariello and so on.",
     image: "algol.webp",
-    // TODO: swap for { bandcamp: "<album id>" } once the album is public on Bandcamp
-    media: { href: "https://ritualfields.bandcamp.com/album/algol" }
+    media: { bandcamp: "1251674550" }
   },
   {
     slug: "the-return-of-the-gods",
