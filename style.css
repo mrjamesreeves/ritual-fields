@@ -14,6 +14,9 @@
 
 html { background: #fff; }
 
+/* the ink wash bleeds past the left gutter by design; never let it become a sideways scroll */
+html, body { overflow-x: clip; }
+
 body {
   font-family: var(--serif);
   color: var(--ink);
