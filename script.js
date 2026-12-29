@@ -15,7 +15,6 @@ const ITEMS = [
     tags: ["video"],
     title: "The Story of the I&nbsp;Ching",
     blurb: "A sprawling catalogue of metaphysics constructed by a binary system that led to our digital world today.",
-    meta: "Video · 15:35",
     image: "i-ching.webp",
     media: { youtube: "j-b-8Dy4vCg" }
   },
@@ -24,29 +23,29 @@ const ITEMS = [
     kind: "Music",
     tags: ["music"],
     title: "Algol",
-    blurb: "A sprawling catalogue of metaphysics constructed by a binary system that led to our digital world today.",
+    blurb: "Algol started with two songs from Andrea Mazzariello\u2019s album, <em>War Footing</em>, that Reeves rewired and slowed down before passing them back to Mazzariello and so on.",
     image: "algol.webp",
-    mediaBg: "#cfcfcf",
-    media: { bandcamp: "1692550640" }
+    // TODO: swap for { bandcamp: "<album id>" } once the album is public on Bandcamp
+    media: { href: "https://ritualfields.bandcamp.com/album/algol" }
   },
   {
     slug: "the-return-of-the-gods",
     kind: "Video",
     tags: ["video"],
     title: "The Return of&nbsp;the&nbsp;Gods",
-    blurb: "A sprawling catalogue of metaphysics constructed by a binary system that led to our digital world today.",
-    meta: "Video · 14:52",
+    blurb: "A journey from ancient storm gods to the development of pantheons, monotheism, and alienation\u2014and maybe back again.",
     image: "return-of-the-gods.webp",
     media: { youtube: "Wo3_XUq085c" }
   },
   {
-    slug: "carthage",
-    kind: "Book",
-    tags: [],
-    title: "Carthage",
-    blurb: "A sprawling catalogue of metaphysics constructed by a binary system that led to our digital world today.",
-    image: "carthage.webp",
-    media: null
+    slug: "je001",
+    kind: "Music",
+    tags: ["music"],
+    title: "Je001",
+    blurb: "A dub techno experiment based on creation and destruction the same process, as well as an Egyptian figurine found in the tomb of the archer Neferhotep.",
+    image: "je001.webp",
+    // TODO: swap for { bandcamp: "<track id>" } once the track is public on Bandcamp
+    media: { href: "https://ritualfields.bandcamp.com/track/001" }
   },
   {
     slug: "dream-club",
@@ -58,6 +57,16 @@ const ITEMS = [
     mediaBg: "#f5f5f5",
     arrow: "#000",
     media: { href: "https://thedream.club" }
+  },
+  {
+    slug: "carthage",
+    kind: "Music",
+    tags: ["music"],
+    title: "Carthage",
+    blurb: "A pair of late-nite excursions made while writing and painting. Contains samples of friends breathing, Middle Western traffic, television static, and the three-thousand-year-old Maitri Upanishad.",
+    image: "carthage.webp",
+    arrow: "#000",
+    media: { bandcamp: "1692550640" }
   }
 ];
 

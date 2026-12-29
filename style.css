@@ -38,7 +38,7 @@ img { display: block; max-width: 100%; }
   grid-template-columns: 489px 612px;
   column-gap: 131px;
   align-items: start;
-  min-height: 850px;
+  min-height: 760px;
 }
 
 .brand {
@@ -133,7 +133,7 @@ body.is-fading .grid { opacity: 0; }
 .item[hidden] { display: none; }
 
 .item-text {
-  width: 267px;
+  width: 320px;
   max-width: 100%;
   display: flex;
   flex-direction: column;
@@ -153,6 +153,7 @@ body.is-fading .grid { opacity: 0; }
   line-height: 1;
   letter-spacing: 0.02em;
   text-transform: uppercase;
+  max-width: 267px;
 }
 
 .item-blurb {
