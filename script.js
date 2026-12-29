@@ -51,7 +51,7 @@ const ITEMS = [
     kind: "App",
     tags: ["dream-club"],
     title: "Dream Club",
-    blurb: "A sprawling catalogue of metaphysics constructed by a binary system that led to our digital world today.",
+    blurb: "Here in the Middle West of the United States, we meet every month to discuss the strange movies in our heads. We built Dream Club to make it easier to remember our dreams.",
     image: "dream-club.webp",
     mediaBg: "#f5f5f5",
     arrow: "#000",
