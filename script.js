@@ -3,7 +3,7 @@
 // To add a project, append an object to ITEMS:
 //   slug   – used in the URL hash (#slug opens its overlay)
 //   kind   – the small label above the title
-//   tags   – which nav filters show it: video | music | dream-club
+//   tags   – which nav filters show it: video | music (Dream Club in the nav is a plain link)
 //   media  – { youtube: "<video id>" } | { bandcamp: "<album id>" } | { bandcampTrack: "<track id>" }
 //            | { href: "<url>" } | null (no action)
 //   image  – file in assets/items/, cropped to 758×1036 (2× of the 379×518 frame)
