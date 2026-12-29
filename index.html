@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ritual Fields</title>
+  <meta name="description" content="Ritual Fields — audio, video, and the metaphysical. Dreams, music, books, and the Dream Club app.">
+  <meta property="og:title" content="Ritual Fields">
+  <meta property="og:description" content="Audio, video, and the metaphysical.">
+  <meta property="og:image" content="https://ritualfields.com/assets/og.png">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://use.typekit.net/ums8war.css">
+  <link rel="stylesheet" href="style.css?v=1">
+  <!-- analytics: self-hosted collector snippet goes here -->
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <a class="brand" href="/" id="home" aria-label="Ritual Fields — show everything">
+        <img class="brand-ink" src="assets/ink.webp" alt="" aria-hidden="true">
+        <img class="brand-logo" src="assets/logo.svg" alt="Ritual Fields" width="443" height="285">
+      </a>
+
+      <nav class="nav" aria-label="Filter projects">
+        <button type="button" data-filter="video">Video</button>
+        <button type="button" data-filter="music">Music</button>
+        <button type="button" data-filter="dream-club">Dream Club</button>
+        <button type="button" data-filter="people">People</button>
+      </nav>
+
+      <div class="intro">
+        <p>Ritual Fields is a lorem ipsum about audio, visual, and metaphysical, Curabitur nec dui venenatis, efficitur mi quis, mollis purus. Maecenas pulvinar massa eget lacus viverra aliquet.</p>
+        <p>Vivamus bibendum, enim ac congue varius, ipsum velit vehicula nibh. Morbi tristique leo libero, eu vestibulum risus. Here are a few things we believe today:</p>
+        <ol>
+          <li>Dreams should be understood as a form of art.</li>
+          <li>The gap becomes a source of creativity.</li>
+          <li>Uselessness is freedom.</li>
+          <li>Receptivity relaxes the will that grips.</li>
+        </ol>
+      </div>
+    </header>
+
+    <main>
+      <ul class="grid" id="grid" aria-live="polite"></ul>
+      <p class="empty" id="empty" hidden>Nothing here yet.</p>
+    </main>
+
+    <footer class="foot">
+      <p>&copy; <span id="year"></span> Ritual Fields &middot; Midnight Radio LLC</p>
+      <p class="foot-links">
+        <a href="https://www.youtube.com/@GodIsAllMouth" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://podcasts.apple.com/podcast/id6809940255" target="_blank" rel="noopener">Apple Podcasts</a>
+        <a href="https://open.spotify.com/show/6lWbneyyHHWc6Td1oIoCLw" target="_blank" rel="noopener">Spotify</a>
+        <a href="https://bsky.app/profile/jamesreeves.co" target="_blank" rel="noopener">Bluesky</a>
+        <a href="mailto:yes@ritualfields.com">Email</a>
+      </p>
+    </footer>
+  </div>
+
+  <dialog class="overlay" id="overlay">
+    <button type="button" class="overlay-close" id="overlay-close" aria-label="Close">&times;</button>
+    <div class="overlay-frame" id="overlay-frame"></div>
+  </dialog>
+
+  <script src="script.js?v=1"></script>
+</body>
+</html>
