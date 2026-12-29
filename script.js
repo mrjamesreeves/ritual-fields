@@ -4,7 +4,8 @@
 //   slug   – used in the URL hash (#slug opens its overlay)
 //   kind   – the small label above the title
 //   tags   – which nav filters show it: video | music | dream-club | people
-//   media  – { youtube: "<video id>" } | { bandcamp: "<album id>" } | { href: "<url>" } | null (no action)
+//   media  – { youtube: "<video id>" } | { bandcamp: "<album id>" } | { bandcampTrack: "<track id>" }
+//            | { href: "<url>" } | null (no action)
 //   image  – file in assets/items/, cropped to 758×1036 (2× of the 379×518 frame)
 //   arrow  – "#fff" (default) or "#000" for light images; mediaBg – optional backing color
 
@@ -43,8 +44,7 @@ const ITEMS = [
     title: "Je001",
     blurb: "A dub techno experiment based on creation and destruction the same process, as well as an Egyptian figurine found in the tomb of the archer Neferhotep.",
     image: "je001.webp",
-    // TODO: swap for { bandcamp: "<track id>" } once the track is public on Bandcamp
-    media: { href: "https://ritualfields.bandcamp.com/track/001" }
+    media: { bandcampTrack: "4180517366" }
   },
   {
     slug: "dream-club",
@@ -157,8 +157,9 @@ function openItem(item) {
   if (item.media.youtube) {
     src = `https://www.youtube-nocookie.com/embed/${item.media.youtube}?autoplay=1&rel=0`;
     frame.classList.remove("is-audio");
-  } else if (item.media.bandcamp) {
-    src = `https://bandcamp.com/EmbeddedPlayer/album=${item.media.bandcamp}/size=large/bgcol=ffffff/linkcol=333333/tracklist=false/transparent=true/`;
+  } else if (item.media.bandcamp || item.media.bandcampTrack) {
+    const ref = item.media.bandcamp ? `album=${item.media.bandcamp}` : `track=${item.media.bandcampTrack}`;
+    src = `https://bandcamp.com/EmbeddedPlayer/${ref}/size=large/bgcol=ffffff/linkcol=333333/tracklist=false/transparent=true/`;
     frame.classList.add("is-audio");
   } else {
     return;
